@@ -4,6 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="referrer" content="no-referrer">
+  <script>
+    if (location.protocol === 'http:' && ['livra.me', 'www.livra.me'].includes(location.hostname)) {
+      location.replace('https://livra.me' + location.pathname + location.search + location.hash)
+    }
+  </script>
   <!-- SEO:inicio -->
   <title>Livra.me | Simulador de aposentadoria e poder de compra</title>
   <meta name="description" content="Quanto guardar para uma viagem ou para viver de renda? Veja como a inflação afeta sua meta, dos depósitos ao último saque da aposentadoria.">
