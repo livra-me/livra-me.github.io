@@ -1,4 +1,4 @@
-# Livra.me · JeanCarloEM.com · I14–16 · FT-005
+# Livra.me · JeanCarloEM.com · I14–17 · FT-005
 name: Indicadores e Pages
 on:
   schedule:
@@ -26,7 +26,7 @@ jobs:
         with:
           node-version: 24
           package-manager-cache: false
-      - name: Renovar séries independentes
+      - name: Renovar séries independentes do BCB, IBGE e CVM
         if: github.event_name == 'schedule' || inputs.atualizar
         run: node .github/indicadores.mjs --atualizar indicadores.json "$RUNNER_TEMP/fontes.json"
       - name: Preservar respostas públicas fora do site

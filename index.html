@@ -42,20 +42,27 @@
   <link rel="icon" href="/recursos/marca.png">
   <link rel="manifest" href="/manifest.webmanifest">
   <script>try{if(localStorage.getItem('livra-tema')==='escuro')document.documentElement.dataset.tema='escuro'}catch{}</script>
-  <script type="module" crossorigin src="/assets/index-C-Ju1jr-.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-CXFfNA-7.css">
+  <script type="module" crossorigin src="/assets/index-Bcmit0wI.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-Cp7p33FG.css">
 </head>
 <body>
 <header><a class="marca" href="#inicio"><img src="/assets/marca-CLyQdidq.svg" width="128" height="46" alt="Livra.me"></a>
 <nav aria-label="Principal"><a href="#inicio"><svg viewBox="0 0 24 24"><path d="M3 10 12 2 21 10V21H3Z M9 21V14H15V21"/></svg>Início</a>
 <a href="#mapa"><svg viewBox="0 0 24 24"><path d="M6 19H17Q23 15 17 12H7Q1 9 7 5H17"/><circle cx="5" cy="19" r="3"/><circle cx="19" cy="5" r="3"/></svg>Objetivos</a>
 <a href="#calcular"><svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 7H16M8 12H9M12 12H13M16 12H17M8 17H9M12 17H13M16 17H17"/></svg>Calcular</a>
-<a href="#planos"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10H22M6 15H10"/></svg>Planos</a>
+<a href="#planos"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 17V9h3v8m3 0V4h3v13m3 0V7h3v10"/></svg><span id="nav-planos">Planos</span></a>
 <a href="#conta"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M5 21V18Q12 10 19 18V21"/></svg><span id="nav-conta">Acesso</span></a></nav>
 <div class="atalhos"><a href="#ajuda" aria-label="Ajuda"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9 10A3 3 0 1 1 13 12Q12 13 12 14M12 17v.1"/></svg></a>
-<a href="#ajustes" aria-label="Preferências de tema"><svg viewBox="0 0 24 24"><path d="M20 14A9 9 0 1 1 10 3 8 8 0 0 0 20 14Z"/></svg></a>
-<a href="#mais" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M4 6H20M4 12H20M4 18H20"/></svg></a></div>
-<p class="risco">Rentabilidade passada não garante resultados futuros. Índices, taxas e rendimentos projetados são estimativas estatísticas, sem garantia.</p></header>
+<button id="tema-rapido" aria-label="Ativar tema escuro"><svg viewBox="0 0 24 24"><path class="lua" d="M20 14A9 9 0 1 1 10 3 8 8 0 0 0 20 14Z"/><g class="sol"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g></svg></button>
+<button id="abrir-menu" aria-label="Menu" aria-controls="mais" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 6H20M4 12H20M4 18H20"/></svg></button></div></header>
+<aside id="aviso-topo" hidden>Resultados passados e estimativas de inflação e rendimento não garantem retornos futuros.<button aria-label="Dispensar aviso por 12 horas" title="Dispensar por 12 horas">×</button></aside>
+<dialog id="mais" aria-labelledby="titulo-menu"><div class="barra-menu"><h2 id="titulo-menu">Menu</h2><button autofocus aria-label="Fechar menu">×</button></div>
+<div class="destinos">
+<a href="#calcular">Calcular</a><a href="#mapa">Objetivos</a><a href="#meus-planos">Minhas simulações</a><a href="#dados-publicos">Indicadores</a>
+<a href="#ajustes"><svg viewBox="0 0 24 24"><path d="M10 2h4l1 3 2 1 3-.5 2 3-2 2v3l2 2-2 3-3-.5-2 1-1 3h-4l-1-3-2-1-3 .5-2-3 2-2v-3l-2-2 2-3 3 .5 2-1Z"/><circle cx="12" cy="12" r="3"/></svg>Preferências</a>
+<a href="#divulgar">Compartilhar</a><a href="#porque">Por que usar?</a><a href="#ajuda">Como começar</a><a href="#estados">Ajuda por situação</a><a href="#site">Mapa do site</a>
+<a href="#privacidade">Privacidade</a><a href="#termos">Termos e avisos</a><a href="#sobre">Sobre e licença</a><a href="#doacao">Apoiar o projeto</a></div>
+<p class="risco">Rentabilidade passada não garante resultados futuros. Índices, taxas e rendimentos projetados são estimativas estatísticas, sem garantia.</p></dialog>
 <main>
 <div id="inicio" class="capa">
 <picture class="foto"><source type="image/avif" srcset="/assets/praia-CwXBBR5R.avif"><img fetchpriority="high" src="/assets/praia-CPzQUaU-.webp" alt="Pegadas na praia ao pôr do sol"></picture>
@@ -87,7 +94,7 @@
 <div id="perguntas"><h3>Quanto e quando?</h3><div class="perguntas"><a href="#xmf">Quanto vou acumular?</a><a href="#pm">Quanto guardar por mês?</a><a href="#nmo">Quando chego à meta?</a><a href="#xai">Quanto preciso ter ao me aposentar?</a><a href="#pa">Quanto posso retirar?</a><a href="#na">Por quanto tempo?</a><a href="#nma">Quando posso me aposentar?</a><a href="#full">Abrir simulação livre</a></div></div>
 <p>O cálculo acontece no seu aparelho. Consultar indicadores públicos requer internet. Também dá para informar as próprias taxas.</p></section>
 <div id="app"><noscript>Ative o JavaScript para simular e compartilhar.</noscript></div>
-<section id="mais"><h2>Menu</h2><div class="links"><a href="#site">Mapa do site</a><a href="#salvos">Minhas simulações</a><a href="#indices">Indicadores</a><a href="#estados">Ajuda por situação</a><a href="#divulgar">Compartilhar</a><a href="#mapa">Objetivos</a><a href="#porque">Por que usar?</a><a href="#ajustes">Preferências</a><a href="#ajuda">Ajuda</a><a href="#privacidade">Privacidade</a><a href="#termos">Termos e avisos</a><a href="#sobre">Sobre e licença</a><a href="#custos">Custos e doação</a></div></section>
+
 <section id="ajuda"><h2>Como começar</h2><p>Escolha uma pergunta e preencha os dados conhecidos. Para descobrir outro valor, mude o campo a calcular. Use vírgula nos decimais e escreva mil sem ponto. A inflação descreve a variação dos preços. O rendimento descreve a variação da reserva.</p><a href="#mapa">Escolher objetivo</a>
 <details id="glossario"><summary>Como interpretar o resultado?</summary><dl>
 <dt>Saldo nominal</dt><dd>O dinheiro acumulado na data indicada.</dd><dt>Poder de compra</dt><dd>O equivalente desse saldo em preços da data do plano.</dd>
@@ -96,13 +103,9 @@
 <dt>Rendimento</dt><dd>O que a reserva ganha ou perde antes do movimento de cada mês, inclusive quando você já está retirando.</dd></dl></details>
 <details><summary>Por que posso receber mais de uma resposta?</summary><p>Diferentes prazos podem atender à mesma meta. Escolha o primeiro mês suficiente, o último financiável ou a igualdade em centavos. A prova mostra os valores vizinhos.</p></details>
 <details><summary>O que acontece se faltar conexão?</summary><p>Preserve a aba e continue editando. Você pode informar taxas manuais se a consulta falhar. Para consultar indicadores, reconecte e repita a ação.</p></details></section>
-<section id="privacidade"><h2>Privacidade</h2><p>Os valores ficam nesta aba por padrão. <span id="dados-da-conta"></span> Os arquivos exportados ficam sob sua guarda, inclusive após a saída. Os cálculos ficam no aparelho. Compartilhar o aplicativo não envia os dados da simulação.</p><a href="#ajustes">Rever preferências de armazenamento</a></section>
+<section id="privacidade"><h2>Privacidade</h2><p>Os valores ficam nesta aba por padrão. <span id="dados-da-conta"></span> Ao dispensar o aviso do cabeçalho, o navegador guarda o horário de retorno por 12 horas. Os arquivos exportados ficam sob sua guarda, inclusive após a saída. Os cálculos ficam no aparelho. Compartilhar o aplicativo não envia os dados da simulação.</p><a href="#ajustes">Rever preferências de armazenamento</a></section>
 <section id="termos"><h2>Termos e avisos</h2><p>Simulações educativas com premissas informadas ou estimadas, sem promessa de rendimento ou cobertura vitalícia. Preços futuros e tributação efetiva podem variar. Confira as condições antes de decidir.</p><a href="#privacidade">Privacidade</a> · <a href="#sobre">Sobre o Livra.me</a></section>
-<section id="sobre"><h2>Sobre e licença</h2><p>Livra.me por <a href="https://www.jeancarloem.com">JeanCarloEM.com</a>. Marca e código próprios proprietários. <a href="https://github.com/livra-me/core">Repositório de acesso restrito</a>.</p><p>Dados econômicos do Banco Central do Brasil e do IBGE. Fotografia de Juan Carlos Seoane Vigo, <a href="https://www.goodfreephotos.com/other-landscapes/footprints-in-the-sands-on-the-beach.jpg.php" rel="noreferrer">Good Free Photos (CC0)</a>. <a href="/licencas.txt">Licenças dos componentes</a>. Os autores conservam os direitos sobre cada componente.</p></section>
-<section id="custos"><h2>Custos de manutenção</h2><p>Faltam comprovantes para totalizar os custos atuais.</p><table><thead><tr><th>Despesa</th><th>Custo atual comprovado</th></tr></thead><tbody><tr><td>Domínio e hospedagem</td><td>Indisponível</td></tr><tr><td>Manutenção</td><td>Indisponível</td></tr></tbody></table><h3 id="historico">Estimativas de 2020</h3>
-<table><thead><tr><th>Despesa</th><th>Período</th><th>Valor previsto</th></tr></thead><tbody>
-<tr><th>Servidor virtual</th><td>Mensal</td><td>R$ 74,99</td></tr><tr><th>Domínio livra.me</th><td>Anual</td><td>R$ 79,99</td></tr></tbody></table>
-<p>O orçamento original reservava 20% para imprevistos e 10% para terceiros. Há um preço ambíguo entre os demais domínios. As estimativas não comprovam pagamentos.</p>
-<small>Fonte · “Conheça nossos custos” e lista de domínios do Livra.me de 2020.</small></section>
+<section id="sobre"><h2>Sobre e licença</h2><p>Livra.me por <a href="https://www.jeancarloem.com">JeanCarloEM.com</a>. Marca e código de uso reservado. <a href="https://github.com/livra-me/core">Repositório de acesso restrito</a>.</p><p>Dados econômicos do Banco Central, do IBGE e das <a href="https://dados.cvm.gov.br/dataset/fi-doc-lamina">lâminas de fundos da CVM</a> (ODbL). Retornos mensais dos índices de referência em reais, consolidados pelo Livra.me. Fotografia de Juan Carlos Seoane Vigo, <a href="https://www.goodfreephotos.com/other-landscapes/footprints-in-the-sands-on-the-beach.jpg.php" rel="noreferrer">Good Free Photos (CC0)</a>. <a href="/licencas.txt">Licenças dos componentes</a>. Os autores conservam os direitos sobre cada componente.</p></section>
+
 <section id="doacao"><h2>Apoiar o projeto</h2><p>Não há campanha de doação ativa. Uma doação voluntária não compra acesso nem substitui uma assinatura.</p></section>
 </main></body></html>

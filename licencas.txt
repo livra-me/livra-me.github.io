@@ -2,6 +2,12 @@ Livra.me · JeanCarloEM.com · Código próprio proprietário.
 
 Foto · Juan Carlos Seoane Vigo, Good Free Photos (CC0).
 
+Base derivada · indicadores.json · ODbL 1.0 · https://opendatacommons.org/licenses/odbl/1-0/
+
+Variações de índices em BRL informadas nas lâminas da CVM · https://dados.cvm.gov.br/dataset/fi-doc-lamina
+
+Séries do Banco Central do Brasil (SGS) e IPCA do IBGE. Consolidação e estimativas do Livra.me.
+
 preact/LICENSE
 The MIT License (MIT)
 
