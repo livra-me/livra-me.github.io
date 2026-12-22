@@ -42,10 +42,11 @@
   <link rel="icon" href="/recursos/marca.png">
   <link rel="manifest" href="/manifest.webmanifest">
   <script>try{if(localStorage.getItem('livra-tema')==='escuro')document.documentElement.dataset.tema='escuro'}catch{}</script>
-  <script type="module" crossorigin src="/assets/index-CzJ5ry2g.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-DmoSv02w.css">
+  <script type="module" crossorigin src="/assets/index-BALHUGsL.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-C9dR-ATf.css">
 </head>
 <body>
+<a class="pular" href="#calcular">Pular para o simulador</a>
 <header><a class="marca" href="#inicio"><img src="/assets/marca-CLyQdidq.svg" width="128" height="46" alt="Livra.me"></a>
 <nav aria-label="Principal"><a href="#inicio"><svg viewBox="0 0 24 24"><path d="M3 10 12 2 21 10V21H3Z M9 21V14H15V21"/></svg>Início</a>
 <a href="#mapa"><svg viewBox="0 0 24 24"><path d="M6 19H17Q23 15 17 12H7Q1 9 7 5H17"/><circle cx="5" cy="19" r="3"/><circle cx="19" cy="5" r="3"/></svg>Objetivos</a>
@@ -57,15 +58,17 @@
 <button id="abrir-menu" aria-label="Menu" aria-controls="mais" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 6H20M4 12H20M4 18H20"/></svg></button></div></header>
 <dialog id="mais" aria-labelledby="titulo-menu"><div class="barra-menu"><h2 id="titulo-menu">Menu</h2><button autofocus aria-label="Fechar menu">×</button></div>
 <div class="destinos">
+<h3>Planejamento</h3>
 <a href="#calcular">Calcular</a><a href="#mapa">Objetivos</a><a href="#meus-planos">Minhas simulações</a><a href="#dados-publicos">Indicadores</a>
+<h3>Aplicativo</h3>
 <a href="#ajustes"><svg viewBox="0 0 24 24"><path d="M10 2h4l1 3 2 1 3-.5 2 3-2 2v3l2 2-2 3-3-.5-2 1-1 3h-4l-1-3-2-1-3 .5-2-3 2-2v-3l-2-2 2-3 3 .5 2-1Z"/><circle cx="12" cy="12" r="3"/></svg>Preferências</a>
-<a href="#divulgar">Compartilhar</a><a href="#porque">Por que usar?</a><a href="#ajuda">Como começar</a><a href="#estados">Ajuda por situação</a><a href="#site">Mapa do site</a>
-<a href="#privacidade">Privacidade</a><a href="#termos">Termos e avisos</a><a href="#sobre">Sobre e licença</a><a href="#doacao">Apoiar o projeto</a></div>
+<a href="#divulgar">Compartilhar</a><h3>Orientações</h3><a href="#porque">Por que usar?</a><a href="#ajuda">Como começar</a><a href="#estados">Ajuda por situação</a><a href="#site">Mapa do site</a>
+<h3>Sobre o Livra.me</h3><a href="#privacidade">Privacidade</a><a href="#termos">Termos e avisos</a><a href="#sobre">Sobre e licença</a><a href="#doacao">Apoiar o projeto</a></div>
 <p class="risco">Rentabilidade passada não garante resultados futuros. Índices, taxas e rendimentos projetados são estimativas estatísticas, sem garantia.</p></dialog>
 <main>
 <div id="inicio" class="capa">
 <picture class="foto"><source type="image/avif" srcset="/assets/praia-CwXBBR5R.avif"><img fetchpriority="high" src="/assets/praia-CPzQUaU-.webp" alt="Pegadas na praia ao pôr do sol"></picture>
-<aside id="aviso-topo" hidden aria-label="Sobre as projeções"><span>Projeções são estimativas. Rendimentos passados não garantem os futuros.</span><button aria-label="Dispensar aviso por 12 horas" title="Dispensar por 12 horas">×</button></aside>
+<aside id="aviso-topo" hidden aria-label="Sobre as projeções"><span>Projeções são estimativas. Rendimentos passados não garantem os futuros.</span><button aria-label="Dispensar aviso por 12 horas" >×</button></aside>
 <div class="chamada"><small>INDEPENDÊNCIA FINANCEIRA</small>
 <h1>E se toda<br>segunda-feira<br><em>fosse sua?</em></h1>
 <p><b>Tomar café sem pressa. Viajar<br> sem contar os dias de férias.</b></p>
@@ -83,19 +86,19 @@
 <p>Você informa a meta. O Livra.me procura o menor depósito suficiente e mostra o que aconteceria com um centavo a menos.</p></details>
 <h3>E depois do último salário?</h3><p><a href="#roteiroReal">Dos 40 aos 105 anos, acompanhe um plano completo</a> · <a href="#poder">Comparar saques</a></p><div id="renda-exemplo"></div><p>Compare o primeiro saque ao último em dinheiro de hoje. Veja quanto precisa acumular para manter o poder de compra enquanto a reserva continua rendendo e os preços mudam.</p>
 <p>Experimente mudar o prazo, o depósito ou a renda. Cada projeção depende das hipóteses que você escolher.</p><a href="#calcular" class="botao">Planejar meu objetivo</a></section>
-<section id="mapa"><small>SEUS CAMINHOS</small><h2>O que você<br> quer conquistar?</h2>
-<p>Viajar sem pressa, ter os fins de tarde livres ou passar um tempo sem salário. Qual desses planos é o seu?</p>
+<section id="mapa"><small>SEUS CAMINHOS</small><h2>O que você quer conquistar?</h2>
+<p>Escolha um objetivo para explorar um exemplo. Se já tiver os valores em mãos, vá direto às perguntas.</p>
 <div class="caminhos">
 <a href="#aposentar"><svg viewBox="0 0 24 24"><path d="M7 21Q12 16 12 8L4 13Q4 6 12 8Q8 1 2 5M12 8Q15 1 22 7L15 9Q22 10 19 16L12 8M3 21H13"/></svg><span><b>Viver de renda</b>Quando posso parar de trabalhar?</span></a>
 <a href="#sonho"><svg viewBox="0 0 24 24"><path d="M3 8 7 6 13 8 18 3Q23 1 21 6L16 11 18 17 16 21 12 14 7 18V21L3 17 6 16 10 11Z"/></svg><span><b>Realizar um sonho</b>A reserva vai pagar a mesma viagem?</span></a>
 <a href="#projeto"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="3"/><path d="M8 7V4H16V7M2 12Q12 17 22 12M12 13V16"/></svg><span><b>Construir uma reserva</b>Quantos meses de liberdade ela paga?</span></a></div>
 <a href="#perguntas" class="botao">Já sei o que quero calcular</a>
 <p><a href="#porque">Veja por que o mesmo dinheiro pode comprar menos</a></p>
-<div id="perguntas"><h3>Quanto e quando?</h3><div class="perguntas"><a href="#xmf">Quanto vou acumular?</a><a href="#pm">Quanto guardar por mês?</a><a href="#nmo">Quando chego à meta?</a><a href="#xai">Quanto preciso ter ao me aposentar?</a><a href="#pa">Quanto posso retirar?</a><a href="#na">Por quanto tempo?</a><a href="#nma">Quando posso me aposentar?</a><a href="#full">Abrir simulação livre</a></div></div>
+<div id="perguntas"><h3>Quanto e quando?</h3><p>Escolha uma pergunta para abrir o simulador com o campo a descobrir já selecionado.</p><div class="perguntas"><div><h4>Enquanto você guarda</h4><a href="#xmf">Quanto vou acumular?</a><a href="#pm">Quanto guardar por mês?</a><a href="#nmo">Quando chego à meta?</a></div><div><h4>Na hora de usar a reserva</h4><a href="#xai">Quanto preciso ter ao me aposentar?</a><a href="#pa">Quanto posso retirar?</a><a href="#na">Por quanto tempo posso retirar?</a><a href="#nma">Quando posso me aposentar?</a></div></div><a href="#full">Abrir simulação livre</a> e escolher outro valor para descobrir.</div>
 <p>O cálculo acontece no seu aparelho. Consultar indicadores públicos requer internet. Também dá para informar as próprias taxas.</p></section>
 <div id="app"><noscript>Ative o JavaScript para simular e compartilhar.</noscript></div>
 
-<section id="ajuda"><h2>Como começar</h2><p>Escolha uma pergunta e preencha os dados conhecidos. Para descobrir outro valor, mude o campo a calcular. Use vírgula nos decimais e escreva mil sem ponto. A inflação descreve a variação dos preços. O rendimento descreve a variação da reserva.</p><a href="#mapa">Escolher objetivo</a>
+<section id="ajuda"><h2>Como começar</h2><p>Escolha uma pergunta e preencha os dados conhecidos. Para descobrir outro valor, mude o campo a calcular. Digite 1000,50 para representar R$ 1.000,50. Deixe um único campo em branco se escolher a descoberta automática. A inflação descreve a variação dos preços. O rendimento descreve a variação da reserva.</p><a href="#mapa">Escolher objetivo</a>
 <details id="glossario"><summary>Como interpretar o resultado?</summary><dl>
 <dt>Saldo nominal</dt><dd>O dinheiro acumulado na data indicada.</dd><dt>Poder de compra</dt><dd>O equivalente desse saldo em preços da data do plano.</dd>
 <dt>Aporte e reajuste</dt><dd>O valor que você guarda e como ele varia. É possível manter o depósito fixo e ainda corrigir a meta pela inflação.</dd>
